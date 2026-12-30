@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "numera-3d",
+    "name": "NUMERA 3D",
+    "category": "Calculator",
+    "tagline": "A calculator with sculpted numerals and an exact decimal engine.",
+    "description": "NUMERA 3D pairs a precision calculator with an isometric display. Each digit is drawn from font contours and extruded into a lit shape. Expressions sit in their own row so a long calculation leaves room for the result.",
+    "platform": "Android",
+    "stack": "Flutter · Dart",
+    "status": "Source available",
+    "repository": "https://github.com/gauravshri0131-byte/kalculator-3d",
+    "updated": "2026-12-05",
+    "packageId": "com.numera.calculator.numera",
+    "icon": "/assets/numera-icon.png",
+    "features": [
+      { "title": "Exact decimal arithmetic", "text": "An arbitrary-precision engine handles parentheses, operator precedence, contextual percentages, negative decimals and repeated equals. For example, 0.1 + 0.2 evaluates to exactly 0.3." },
+      { "title": "Extruded type", "text": "Vector contours form the front faces and side walls. Directional lighting defines each bevel and facet. Long results scale to fit and can scroll horizontally." },
+      { "title": "Skins and utilities", "text": "Graphite and Andy are among the available styles. The source also includes a scientific keypad, calculation history, and unit and currency conversion." }
+    ],
+    "availability": "The GitHub repository contains the Flutter source. Its README documents a debug APK build."
+  },
+  {
+    "slug": "pingu",
+    "name": "Pingu",
+    "category": "Self-care pet",
+    "tagline": "Check in, build a routine, and look after a little penguin.",
+    "description": "Pingu is an offline-first self-care companion. Set small daily goals, log how you feel, and spend the pebbles you earn on outfits and room decorations for your penguin.",
+    "platform": "Android · Web",
+    "stack": "React · TypeScript · Capacitor",
+    "status": "Source available",
+    "repository": "https://github.com/gauravshri0131-byte/pingu",
+    "updated": "2026-12-05",
+    "packageId": "com.pingu.selfcare",
+    "features": [
+      { "title": "Daily check-ins", "text": "Track goals and streaks, record a mood in the calendar, keep gratitude notes, or follow a one-minute box breathing exercise." },
+      { "title": "A pet to make your own", "text": "Customize Pingu’s colors, outfits and room. Send your penguin on adventures, collect smaller pets, and earn pebbles by completing goals." },
+      { "title": "Local by design", "text": "Goals, reflections and preferences stay on the device. Android supports optional local reminders and home-screen widgets. The app can export or restore a JSON backup and erase saved data." }
+    ],
+    "availability": "The GitHub repository contains the React app and its Capacitor Android project."
+  },
+  {
+    "slug": "3d-forge",
+    "name": "3D Forge",
+    "packageId": "com.guharo.forge3d",
+    "category": "3D creation",
+    "tagline": "Model, sculpt and animate 3D objects on Android.",
+    "description": "3D Forge brings mesh editing, clay sculpting and a keyframe timeline to an Android workspace. Start with a scene preset, shape the mesh, and export the result as OBJ or GLB.",
+    "platform": "Android",
+    "stack": "Kotlin",
+    "status": "Private development",
+    "version": "1.0",
+    "updated": "2026-11-30",
+    "features": [
+      { "title": "Mesh editing", "text": "Edit at the vertex, edge or face level. Extrude geometry and use Smart Mesh tools to build a model." },
+      { "title": "Soft clay sculpting", "text": "Shape surfaces with soft clay tools. Mirror X applies strokes symmetrically across the model." },
+      { "title": "Animation and export", "text": "Set keyframes on a timeline, try different scene presets, and export models as OBJ or binary glTF (GLB)." }
+    ],
+    "availability": "Version 1.0 is an Android development build in a private repository."
+  },
+  {
+    "slug": "weather3d",
+    "name": "Weather3D",
+    "category": "Weather",
+    "tagline": "A seven-day forecast with a continuously rendered 3D sky.",
+    "description": "Weather3D turns a forecast into an interactive Android sky. Scrub through an hour and see the lighting, cloud geometry and precipitation change with it. Flutter handles the forecast interface, while a native renderer draws the scene.",
+    "platform": "Android",
+    "stack": "Flutter · Kotlin · OpenGL ES 3",
+    "status": "Private development",
+    "version": "0.7",
+    "updated": "2026-11-29",
+    "requirements": "Android 8.0+ · OpenGL ES 3.0",
+    "features": [
+      { "title": "One sky, 168 hours", "text": "Open-Meteo supplies current conditions, 168 hourly samples and seven daily forecasts. Search for a city or optionally use your current location, save places, and revisit cached forecasts offline." },
+      { "title": "Real-time atmosphere", "text": "The renderer draws cloud meshes, sunlight and shadows, sun and moon geometry, and rain or snow as 3D particles. Automatic graphics quality adjusts to sustained frame timing." },
+      { "title": "Forecast beyond the canvas", "text": "Inspect hourly charts and daily details, pin a home-screen widget, or share a weather card captured from the rendered sky. Sound, haptics and lightning effects are opt-in." }
+    ],
+    "availability": "Version 0.7 is a sideload development build. City search and forecast data come from Open-Meteo, with location search via GeoNames. Authoritative severe-weather alerts are unavailable in this build."
+  },
+  {
+    "slug": "subtrack",
+    "name": "SubTrack",
+    "packageId": "com.subtrack.app.subtrack",
+    "category": "Finance & Utility",
+    "tagline": "Track subscriptions, spot duplicate spend, and schedule pre-debit alerts offline.",
+    "description": "SubTrack is a privacy-first recurring-bill tracker in Dark Obsidian and Warm Beige light themes. Track plans across eight currencies with offline FX normalization, import drafts via Quick Bundles or Smart Paste CSV, explore an isolated demo sandbox, and get local reminders before renewals or trial cutoffs.",
+    "platform": "Android · Web",
+    "stack": "Flutter · Dart",
+    "status": "Closed testing",
+    "version": "1.1.0+2",
+    "updated": "2026-12-30",
+    "requirements": "Android 5.0+ · Offline-first",
+    "icon": "/assets/subtrack-icon.png",
+    "features": [
+      { "title": "Obsidian Glass & Warm Beige UI", "text": "Switch seamlessly between Dark Obsidian and Warm Beige light themes with a live budget ring, category filters, monthly spend trajectory charts, and category donut breakdowns." },
+      { "title": "Multi-currency, Quick Bundles & Smart Paste", "text": "Normalize USD, INR, EUR, GBP, JPY, AED, CAD, and AUD using editable offline FX reference rates. Add subscriptions in bulk from preset bundles, free-text/CSV Smart Paste drafts, or the interactive Sandbox guide." },
+      { "title": "Local-only storage & 48h reminders", "text": "Subscriptions, autopay tags, and manage links stay on your device in local storage. Optional local notifications alert you 24h, 48h, or 72h before charges without accounts, ads, or bank/SMS access." }
+    ],
+    "dataSafety": {
+      "collectsPersonalData": false,
+      "sharesDataWithThirdParties": false,
+      "dataCollectedSummary": "SubTrack stores subscriptions, budgets, theme and currency preferences, and user-entered autopay or manage-link metadata strictly in private local device storage. Guharo collects no personal data, runs no analytics or ad SDKs, and never accesses bank logins, SMS messages, or emails."
+    },
+    "availability": "Version 1.1.0+2 (com.subtrack.app.subtrack) is prepared as a release-signed Android App Bundle (.aab) for Google Play closed testing alongside a Flutter Web preview on Vercel."
+  }
+]

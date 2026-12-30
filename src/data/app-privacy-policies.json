@@ -1,0 +1,379 @@
+{
+  "pingu": {
+    "appName": "Pingu",
+    "packageId": "com.pingu.selfcare",
+    "version": "1.0.0",
+    "effectiveDate": "December 11, 2026",
+    "supportEmail": "guharu.us@gmail.com",
+    "intro": "Pingu is a private, offline-first self-care companion app. Your privacy is built into the architecture of the app: we do not collect, store, sell, or share your personal data on any external server.",
+    "sections": [
+      {
+        "heading": "1. Data Stored on Your Device",
+        "paragraphs": [
+          "All information you enter in Pingu remains 100% local on your device, including:"
+        ],
+        "bullets": [
+          { "text": "Your display name, pet name, pronouns, avatar colors, outfits, furniture, and micropet progress" },
+          { "text": "Daily self-care goals, streaks, mood check-ins, reflections, gratitude notes, and notification preferences" }
+        ],
+        "afterParagraphs": [
+          "This data is saved locally in your app's localStorage (pingu_app_state_v1) and mirrored locally in Android SharedPreferences (PinguWidgetPrefs) solely to keep your Android Home Screen Widgets up to date."
+        ]
+      },
+      {
+        "heading": "2. Zero Data Collection or Third-Party Tracking",
+        "bullets": [
+          { "label": "No Cloud Servers or Accounts", "text": "Pingu does not require account registration and does not transmit your habits, moods, reflections, or personal details over the internet." },
+          { "label": "No Ads or Analytics", "text": "Pingu contains no advertising SDKs, behavioral tracking, crash-analytics telemetry, or third-party data brokers." }
+        ]
+      },
+      {
+        "heading": "3. Device Permissions",
+        "paragraphs": [
+          "Pingu requests only the minimum permissions needed for optional on-device features:"
+        ],
+        "bullets": [
+          { "label": "Notifications & Alarms (Optional)", "text": "Used solely when enabled by you to schedule offline local reminders (morning check-ins, goal nudges, adventure return alerts, and evening wind-down)." },
+          { "label": "Vibration", "text": "Used only for optional in-app haptic feedback and local notification alerts." }
+        ],
+        "afterParagraphs": [
+          "Pingu does not request access to your camera, microphone, contacts, precise location, or external file storage."
+        ]
+      },
+      {
+        "heading": "4. Backups & Permanent Data Deletion",
+        "paragraphs": [
+          "You remain in full control of your data at all times:"
+        ],
+        "bullets": [
+          { "label": "Export & Restore", "text": "You can export a portable JSON backup file of your local state at any time and restore it manually offline." },
+          { "label": "Delete All Data", "text": "You can permanently erase all saved pet progress, goals, moods, widget data, and scheduled local notifications anytime inside Menu / Profile -> Reset / Delete All Data, or by uninstalling the app." }
+        ]
+      },
+      {
+        "heading": "5. Well-Being Disclaimer",
+        "paragraphs": [
+          "Pingu is designed for everyday mindfulness, gentle habit building, and relaxation. It is not a medical device and does not provide medical, psychological, or clinical diagnosis or treatment."
+        ]
+      },
+      {
+        "heading": "6. Children's Privacy",
+        "paragraphs": [
+          "Because Pingu operates locally on-device and collects zero personal data from any user, it does not knowingly collect personal information from children or adults."
+        ]
+      },
+      {
+        "heading": "7. Changes to This Policy",
+        "paragraphs": [
+          "If this Privacy Policy is updated in a future version of Pingu, the updated text will be published inside the app and on our policy page with a revised effective date."
+        ]
+      },
+      {
+        "heading": "8. Contact Us",
+        "paragraphs": [
+          "If you have questions about this Privacy Policy, contact us using the support email below."
+        ],
+        "contactEmail": "guharu.us@gmail.com"
+      }
+    ]
+  },
+  "numera-3d": {
+    "appName": "KALCULATOR 3D",
+    "packageId": "com.numera.calculator.numera",
+    "effectiveDate": "December 11, 2026",
+    "supportEmail": "guharu.us@gmail.com",
+    "intro": "KALCULATOR 3D (\"the App\") is built with a privacy-first design. This Privacy Policy explains how information is handled when you use the App on Android or Web.",
+    "sections": [
+      {
+        "heading": "1. Information We Do Not Collect",
+        "paragraphs": [
+          "KALCULATOR 3D does not require an account and does not collect, sell, rent, or share personal information. Specifically, the App does not collect or track:"
+        ],
+        "bullets": [
+          { "text": "Names, email addresses, phone numbers, or account credentials" },
+          { "text": "Device identifiers, Advertising IDs, or analytics/telemetry profiles" },
+          { "text": "Contacts, location, camera, microphone, or personal files" },
+          { "text": "Any mathematical inputs, expressions, or calculation results for external servers" }
+        ],
+        "afterParagraphs": [
+          "The App contains no third-party advertising SDKs and no behavioral analytics trackers."
+        ]
+      },
+      {
+        "heading": "2. Local On-Device Storage",
+        "paragraphs": [
+          "All core calculator features—including Basic mode, Scientific mode, 3D rendering, Calculation History, Wallpapers, and SFX audio—run locally on your device. The App stores only the following data locally on your device using local app preferences/cache:"
+        ],
+        "bullets": [
+          { "label": "User Preferences", "text": "Selected visual skin, sound toggle, reduced motion setting, and onboarding state (SharedPreferences)." },
+          { "label": "Calculation History", "text": "Expressions, results, and timestamps saved locally (numera_calculation_history) so you can search, copy, or restore previous calculations. You can delete individual entries or clear all history at any time inside the History screen." },
+          { "label": "Offline Currency Cache", "text": "Latest fetched exchange rates and their update timestamp (numera_cached_exchange_rates, numera_cached_exchange_timestamp) so currency conversion works offline." },
+          { "label": "Audio Cache", "text": "Bundled keypad sound clips extracted to the app's temporary cache directory for instant playback." }
+        ],
+        "afterParagraphs": [
+          "Clearing app data or uninstalling the App removes all locally stored preferences, history, and cached files."
+        ]
+      },
+      {
+        "heading": "3. Permissions Used",
+        "paragraphs": [
+          "KALCULATOR 3D requests only the minimum system permissions needed for its features:"
+        ],
+        "bullets": [
+          { "label": "Internet Access (android.permission.INTERNET)", "text": "Used by the Unit Converter's Exchange Rate feature to fetch public currency rates from https://open.er-api.com/v6/latest/USD via an anonymous HTTPS GET request (no personal data or user inputs are transmitted), as well as standard font/viewer asset loading where needed. Note that external third-party APIs receive standard network connection metadata (such as your IP address) as part of normal internet routing." },
+          { "label": "Set Wallpaper (android.permission.SET_WALLPAPER)", "text": "Used solely when you explicitly tap \"Set as Android Wallpaper\" inside the Wallpapers section to apply a 3D wallpaper image generated on your device to your Home Screen and/or Lock Screen." },
+          { "label": "Clipboard", "text": "Accessed only when you explicitly tap a Copy button in Calculation History or Unit Conversion to copy a result to your clipboard." },
+          { "label": "Home Screen Widget", "text": "Syncs your current calculator readout locally to the Android Home Screen widget on your device." }
+        ]
+      },
+      {
+        "heading": "4. Children's Privacy",
+        "paragraphs": [
+          "Because KALCULATOR 3D does not collect personal information from any user, it does not knowingly collect personal data from children under the age of 13 (or the applicable age of digital consent in your jurisdiction)."
+        ]
+      },
+      {
+        "heading": "5. Third-Party Links & Services",
+        "paragraphs": [
+          "The Exchange Rate converter relies on public currency data provided by ExchangeRate-API (open.er-api.com). We do not share any user-identifying information with this provider."
+        ]
+      },
+      {
+        "heading": "6. Changes to This Policy",
+        "paragraphs": [
+          "We may update this Privacy Policy if new features or permissions are added in future releases. Any updates will be reflected by an updated Effective Date above and in the app's Terms & Privacy section."
+        ],
+        "contactEmail": "guharu.us@gmail.com"
+      }
+    ]
+  },
+  "3d-forge": {
+    "appName": "3D Forge",
+    "packageId": "com.guharo.forge3d",
+    "developer": "guharo (Gaurav Shrivastava)",
+    "location": "Jaipur, Rajasthan, India",
+    "effectiveDate": "December 11, 2026",
+    "supportEmail": "guharu.us@gmail.com",
+    "intro": "3D Forge (\"the App\") is a mobile 3D modeling, sculpting, and animation application. Your privacy is important to us. 3D Forge does not require account registration and does not collect, store, or sell your personal data on our servers.",
+    "sections": [
+      {
+        "heading": "1. Overview",
+        "paragraphs": [
+          "3D Forge (\"the App\") is a mobile 3D modeling, sculpting, and animation application. Your privacy is important to us. 3D Forge does not require account registration and does not collect, store, or sell your personal data on our servers."
+        ]
+      },
+      {
+        "heading": "2. Data Processed Locally on Your Device",
+        "bullets": [
+          { "label": "3D Projects & Exports", "text": "All 3D models, scenes, textures, animations, and exported files (.GLB, .OBJ) are created and stored locally on your device. When you choose to save or share a file using Android's system file picker (Storage Access Framework), you control where the file is saved." },
+          { "label": "App Preferences", "text": "Basic settings (such as onboarding completion and Pro entitlement cache) are stored locally on your device via Android SharedPreferences." }
+        ]
+      },
+      {
+        "heading": "3. Third-Party Services",
+        "paragraphs": [
+          "The App uses official Google Play services, which may collect limited device or transaction data according to Google's own privacy policy:"
+        ],
+        "bullets": [
+          { "label": "Google Play Billing", "text": "Used to process and verify Pro subscriptions (monthly, six_month, yearly). All payment information is handled securely by Google Play; we never receive or store your credit card or payment details." },
+          { "label": "Google Play In-App Updates & In-App Review", "text": "Used to check for app updates and allow you to rate the app within Google Play." }
+        ],
+        "links": [
+          { "prefix": "For more information, please review ", "label": "Google's Privacy Policy", "href": "https://policies.google.com/privacy", "suffix": "." }
+        ]
+      },
+      {
+        "heading": "4. Permissions",
+        "paragraphs": [
+          "3D Forge does not request access to your camera, microphone, contacts, or location. File import/export uses Android's standard document picker so you only grant access to the specific files you select."
+        ]
+      },
+      {
+        "heading": "5. Children's Privacy",
+        "paragraphs": [
+          "3D Forge does not knowingly collect any personal information from children under 13 (or the applicable age in your jurisdiction)."
+        ]
+      },
+      {
+        "heading": "6. Changes to This Policy",
+        "paragraphs": [
+          "We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised effective date."
+        ]
+      },
+      {
+        "heading": "7. Contact Us",
+        "paragraphs": [
+          "If you have any questions about this Privacy Policy, please contact:",
+          "Developer: guharo (Gaurav Shrivastava)",
+          "Location: Jaipur, Rajasthan, India"
+        ],
+        "contactEmail": "guharu.us@gmail.com"
+      }
+    ]
+  },
+  "weather3d": {
+    "appName": "Weather3D",
+    "effectiveDate": "December 11, 2026",
+    "supportEmail": "guharu.us@gmail.com",
+    "intro": "Weather3D is a real-time weather application developed to provide weather forecasts, 3D weather scenes, widgets, and related weather information.",
+    "sections": [
+      {
+        "heading": "1. Information We Collect",
+        "paragraphs": [
+          "Weather3D may process:"
+        ],
+        "bullets": [
+          { "text": "Location information when you explicitly choose Use My Location." },
+          { "text": "Location search text when you search for a city." },
+          { "text": "Weather data for your selected locations." },
+          { "text": "Saved locations and app preferences." },
+          { "text": "Forecast information used by Android home-screen widgets." },
+          { "text": "Temporary weather images when you use the sharing feature." }
+        ],
+        "afterParagraphs": [
+          "Weather3D does not continuously track your location in the background."
+        ]
+      },
+      {
+        "heading": "2. How Information Is Used",
+        "paragraphs": [
+          "Information is used to:"
+        ],
+        "bullets": [
+          { "text": "Retrieve weather forecasts for selected locations." },
+          { "text": "Display 3D weather conditions, forecasts, widgets, and insights." },
+          { "text": "Save your settings and selected locations on your device." },
+          { "text": "Generate weather share cards when you request them." },
+          { "text": "Refresh widgets using cached or updated forecast data." }
+        ]
+      },
+      {
+        "heading": "3. Third-Party Services",
+        "paragraphs": [
+          "Weather3D uses Open-Meteo weather, geocoding, and air-quality services. When weather data is requested, the selected location's coordinates may be sent to these services. City search text may also be sent to the geocoding service.",
+          "Weather3D may also use Android system services for location permission, widgets, sharing, audio, and haptic feedback."
+        ],
+        "links": [
+          { "prefix": "Open-Meteo data is subject to its own terms and privacy practices: ", "label": "Open-Meteo Privacy and Terms", "href": "https://open-meteo.com/en/terms", "suffix": "." }
+        ]
+      },
+      {
+        "heading": "4. Data Storage",
+        "paragraphs": [
+          "Saved locations, preferences, cached forecasts, and widget data are stored locally on your device. Weather3D does not operate its own user account database or advertising profile.",
+          "Removing a saved location removes it from the app's saved-location list. Clearing the app's storage removes locally stored app data."
+        ]
+      },
+      {
+        "heading": "5. Analytics and Advertising",
+        "paragraphs": [
+          "Weather3D does not currently use advertising, analytics tracking, or user profiling."
+        ]
+      },
+      {
+        "heading": "6. Data Sharing",
+        "paragraphs": [
+          "Weather3D does not sell personal information. Data is shared only when required to provide requested functionality, such as:"
+        ],
+        "bullets": [
+          { "text": "Sending selected coordinates to weather services." },
+          { "text": "Opening Android's share sheet when you choose to share a weather card." },
+          { "text": "Providing data to Android widgets on your device." }
+        ]
+      },
+      {
+        "heading": "7. Children's Privacy",
+        "paragraphs": [
+          "Weather3D is not designed to collect personal information from children. The app does not knowingly collect personal information from children."
+        ]
+      },
+      {
+        "heading": "8. Security",
+        "paragraphs": [
+          "Weather3D uses local Android storage and platform security controls. No method of electronic storage or transmission is completely secure."
+        ]
+      },
+      {
+        "heading": "9. Changes to This Policy",
+        "paragraphs": [
+          "This policy may be updated when the app's features or services change. The updated policy will show a revised effective date."
+        ]
+      },
+      {
+        "heading": "10. Contact",
+        "paragraphs": [
+          "For privacy questions, contact:"
+        ],
+        "contactEmail": "guharu.us@gmail.com"
+      }
+    ]
+  },
+  "subtrack": {
+    "appName": "SubTrack",
+    "packageId": "com.subtrack.app.subtrack",
+    "developer": "Guharo (Harsh Khatri & Gaurav Shrivastava)",
+    "version": "1.1.0+2",
+    "effectiveDate": "December 30, 2026",
+    "supportEmail": "guharo.us@gmail.com",
+    "intro": "SubTrack is a privacy-first, offline subscription and recurring-bill tracker developed by Guharo (Harsh Khatri and Gaurav Shrivastava). Your financial notes, subscriptions, and preferences remain strictly on your device — we operate zero accounts, zero analytics SDKs, zero ad networks, and zero cloud sync servers.",
+    "sections": [
+      {
+        "heading": "1. Zero Data Collection, Accounts, or Cloud Sync",
+        "bullets": [
+          { "label": "Local-Only Persistence", "text": "All subscription names, amounts, billing cycles, renewal dates, trial flags, category filters, monthly budgets, currency choices, offline FX reference overrides, theme settings, autopay tags, and optional manage/cancel URLs are stored solely on your device in private app storage (SharedPreferences keys subtrack_subscriptions_v1 and subtrack_preferences_v1)." },
+          { "label": "No Analytics or Advertising SDKs", "text": "SubTrack contains zero behavioral telemetry, zero crash-tracking trackers, and zero advertising SDKs." },
+          { "label": "Volatile Sandbox Preview", "text": "The interactive Sample Sandbox mode runs strictly in memory without writing demo bills to local storage or scheduling system alarms." }
+        ]
+      },
+      {
+        "heading": "2. No Bank, SMS, Email, or Payment Scraping",
+        "paragraphs": [
+          "SubTrack never connects to your bank accounts, payment processors, SMS inbox, or email accounts. Autopay source labels (such as UPI Autopay, Card, App Store, Google Play, or Bank Mandate), Quick Bundles, Smart Paste/CSV draft entries, and optional manage links are 100% user-entered or user-assisted offline."
+        ],
+        "afterParagraphs": [
+          "Multi-currency conversions use bundled offline reference rates and any manual overrides you configure locally — no external foreign-exchange network requests are performed."
+        ]
+      },
+      {
+        "heading": "3. Android Permissions Declared",
+        "paragraphs": [
+          "SubTrack declares only the minimum Android permissions needed for optional local renewal reminders:"
+        ],
+        "bullets": [
+          { "label": "Notifications (android.permission.POST_NOTIFICATIONS)", "text": "Optional permission requested only when you enable renewal and trial alerts to deliver on-device reminders at your chosen 24h, 48h, or 72h lead time." },
+          { "label": "Boot Receiver (android.permission.RECEIVE_BOOT_COMPLETED)", "text": "Used solely to reschedule your enabled local renewal reminders automatically after a device reboot or app update." },
+          { "label": "Permissions Not Requested", "text": "SubTrack declares no INTERNET, camera, microphone, contacts, SMS, call-log, or location permissions." }
+        ]
+      },
+      {
+        "heading": "4. Clipboard & Optional Manage Links",
+        "paragraphs": [
+          "SubTrack accesses the system clipboard only when you explicitly tap Paste Clipboard (during Smart Paste CSV import), Copy Link (on a manage URL), or Copy URL (for this policy). Optional manage/cancel URLs are validated locally and stored offline for your reference without background network fetches."
+        ]
+      },
+      {
+        "heading": "5. Data Retention & Permanent Deletion",
+        "paragraphs": [
+          "Your records remain under your control on your device until you choose to remove them. You can pause or delete individual subscriptions anytime, use Settings -> Clear All Bills to wipe tracked plans, or clear app storage / uninstall SubTrack to remove all local app data permanently."
+        ],
+        "afterParagraphs": [
+          "If you email support at guharo.us@gmail.com, your correspondence is retained only as needed to resolve your inquiry. You may request deletion of support correspondence at any time."
+        ]
+      },
+      {
+        "heading": "6. Children's Privacy & Policy Updates",
+        "paragraphs": [
+          "Because SubTrack operates locally on-device and collects zero personal data, it does not knowingly collect personal information from children under 13 or the applicable age of consent in your jurisdiction.",
+          "If future versions introduce new capabilities or permissions, this Privacy Policy will be updated both inside SubTrack (Settings -> Privacy Policy) and at https://guharo.us/apps/subtrack/privacy-policy/ with a revised effective date."
+        ]
+      },
+      {
+        "heading": "7. Contact Us",
+        "paragraphs": [
+          "For privacy questions, support, or data deletion requests regarding SubTrack, contact Guharo (Harsh Khatri & Gaurav Shrivastava):"
+        ],
+        "contactEmail": "guharo.us@gmail.com"
+      }
+    ]
+  }
+}

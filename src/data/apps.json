@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "kalkulator",
+    "name": "Kalkulator",
+    "tagline": "An offline calculator with history, percentages, and tactile keys.",
+    "description": "Do everyday math with a clear display, nine color themes, and recent results you can reuse. Kalkulator is being prepared for Google Play closed testing.",
+    "category": "Tools",
+    "status": "Preparing for closed testing",
+    "version": "1.0.0",
+    "packageId": "com.guharo.kalkulator",
+    "playStoreUrl": null,
+    "minAndroid": "Android 7.0+",
+    "updatedDate": "December 8, 2026",
+    "icon": "/assets/kalkulator-icon.png",
+    "screenshots": [
+      { "src": "/assets/kalkulator-calculator.png", "alt": "Kalkulator in the Midnight theme showing 200 plus 20 equals 220" },
+      { "src": "/assets/kalkulator-clay.png", "alt": "Kalkulator keypad and display in the Clay theme" }
+    ],
+    "highlights": [
+      "Works offline for arithmetic, decimals, and percentages",
+      "Recall recent results from local calculation history",
+      "Choose Indian or international number grouping, colors, haptics, and key sounds"
+    ],
+    "dataSafety": {
+      "collectsPersonalData": false,
+      "sharesDataWithThirdParties": false,
+      "dataCollectedSummary": "Kalkulator performs calculations on your device and stores up to 50 recent results, visual and sound settings, and Play prompt timing in private app storage. Guharo does not receive this information. History stays until cleared or displaced by newer entries. Clear it from Calculation history, or clear the app’s Android storage or uninstall to remove all app data. The clipboard is used only when you choose to copy a result. The app does not have accounts, ads, or analytics. If you contact support, Guharo receives your email address, message, and attachments to respond and resolve the issue. We retain that correspondence as needed for support and applicable recordkeeping. Email support to request deletion of your correspondence.",
+      "permissions": [
+        "No sensitive device permissions requested. A Google Play billing capability is included for compatibility, with no products or checkout in this version."
+      ],
+      "thirdPartyServices": [
+        "Google Play processes update and in-app review requests and handles any review you choose to submit under Google’s Privacy Policy (https://policies.google.com/privacy). Kalkulator does not send calculation history with those requests."
+      ]
+    }
+  }
+]

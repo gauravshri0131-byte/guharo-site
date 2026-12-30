@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "example-app",
+    "name": "Example App",
+    "tagline": "A fast, distraction-free utility for Android.",
+    "description": "Replace this example file or copy entries into src/data/apps.json when you publish an app on Google Play.",
+    "category": "Utilities",
+    "status": "In Testing",
+    "version": "1.0.0",
+    "packageId": "us.guharo.example",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=us.guharo.example",
+    "minAndroid": "Android 8.0+",
+    "updatedDate": "December 8, 2026",
+    "highlights": [
+      "Runs completely offline with zero account required",
+      "Clean, lightweight interface with system dark mode",
+      "Minimal permissions and transparent data safety"
+    ],
+    "dataSafety": {
+      "collectsPersonalData": false,
+      "sharesDataWithThirdParties": false,
+      "dataCollectedSummary": "This app stores user preferences locally on the device and does not transmit personal data to external servers.",
+      "permissions": [
+        "No sensitive device permissions required"
+      ],
+      "thirdPartyServices": [
+        "Google Play Services (app distribution and Play Store integrity)"
+      ]
+    }
+  }
+]

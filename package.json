@@ -1,0 +1,12 @@
+{
+  "name": "guharo-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal Google Play developer portfolio and privacy policy site for Guharo (guharo.us).",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/verify.mjs",
+    "preview": "npx serve dist"
+  }
+}
