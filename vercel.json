@@ -3,6 +3,43 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/apps/subtrack",
+      "destination": "/apps/payque/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/subtrack/",
+      "destination": "/apps/payque/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/subtrack/privacy-policy",
+      "destination": "/apps/payque/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/subtrack/privacy-policy/",
+      "destination": "/apps/payque/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/subtrack/privacy",
+      "destination": "/apps/payque/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/subtrack/privacy/",
+      "destination": "/apps/payque/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/subtrack-icon.png",
+      "destination": "/assets/payque-icon.png",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

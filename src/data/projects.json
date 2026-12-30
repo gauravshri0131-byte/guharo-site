@@ -77,19 +77,19 @@
     "availability": "Version 0.7 is a sideload development build. City search and forecast data come from Open-Meteo, with location search via GeoNames. Authoritative severe-weather alerts are unavailable in this build."
   },
   {
-    "slug": "subtrack",
-    "name": "SubTrack",
-    "packageId": "com.subtrack.app.subtrack",
+    "slug": "payque",
+    "name": "PayQue",
+    "packageId": "com.guharo.payque",
     "category": "Finance & Utility",
     "tagline": "Track subscriptions, spot duplicate spend, and schedule pre-debit alerts offline.",
-    "description": "SubTrack is a privacy-first recurring-bill tracker in Dark Obsidian and Warm Beige light themes. Track plans across eight currencies with offline FX normalization, import drafts via Quick Bundles or Smart Paste CSV, explore an isolated demo sandbox, and get local reminders before renewals or trial cutoffs.",
+    "description": "PayQue is a privacy-first recurring-bill tracker in Dark Obsidian and Warm Beige light themes. Track plans across eight currencies with offline FX normalization, import drafts via Quick Bundles or Smart Paste CSV, explore an isolated demo sandbox, and get local reminders before renewals or trial cutoffs.",
     "platform": "Android · Web",
     "stack": "Flutter · Dart",
     "status": "Closed testing",
     "version": "1.1.0+2",
     "updated": "2026-12-30",
     "requirements": "Android 5.0+ · Offline-first",
-    "icon": "/assets/subtrack-icon.png",
+    "icon": "/assets/payque-icon.png",
     "features": [
       { "title": "Obsidian Glass & Warm Beige UI", "text": "Switch seamlessly between Dark Obsidian and Warm Beige light themes with a live budget ring, category filters, monthly spend trajectory charts, and category donut breakdowns." },
       { "title": "Multi-currency, Quick Bundles & Smart Paste", "text": "Normalize USD, INR, EUR, GBP, JPY, AED, CAD, and AUD using editable offline FX reference rates. Add subscriptions in bulk from preset bundles, free-text/CSV Smart Paste drafts, or the interactive Sandbox guide." },
@@ -98,8 +98,8 @@
     "dataSafety": {
       "collectsPersonalData": false,
       "sharesDataWithThirdParties": false,
-      "dataCollectedSummary": "SubTrack stores subscriptions, budgets, theme and currency preferences, and user-entered autopay or manage-link metadata strictly in private local device storage. Guharo collects no personal data, runs no analytics or ad SDKs, and never accesses bank logins, SMS messages, or emails."
+      "dataCollectedSummary": "PayQue stores subscriptions, budgets, theme and currency preferences, and user-entered autopay or manage-link metadata strictly in private local device storage. Guharo collects no personal data, runs no analytics or ad SDKs, and never accesses bank logins, SMS messages, or emails."
     },
-    "availability": "Version 1.1.0+2 (com.subtrack.app.subtrack) is prepared as a release-signed Android App Bundle (.aab) for Google Play closed testing alongside a Flutter Web preview on Vercel."
+    "availability": "Version 1.1.0+2 (com.guharo.payque) is prepared as a release-signed Android App Bundle (.aab) for Google Play closed testing alongside a Flutter Web preview on Vercel."
   }
 ]

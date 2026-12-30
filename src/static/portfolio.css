@@ -315,10 +315,10 @@
   background: radial-gradient(ellipse at 18% 8%, #f3d3b6, transparent 57%), linear-gradient(128deg, #dca992, #ae7a75);
 }
 
-.project-art--subtrack {
+.project-art--payque {
   background: radial-gradient(ellipse at 58% 42%, #292246 0%, #141724 58%, #090a0f 100%);
 }
-.subtrack-glow {
+.payque-glow {
   position: absolute;
   width: 54%;
   aspect-ratio: 1;
@@ -326,21 +326,21 @@
   background: radial-gradient(circle, #b8935a38 0%, #7c3aed2a 55%, transparent 75%);
   filter: blur(12px);
 }
-.subtrack-orbit {
+.payque-orbit {
   position: absolute;
   width: 56%;
   aspect-ratio: 1;
   border-radius: 50%;
   border: 1px solid #e7d1a530;
 }
-.subtrack-object {
+.payque-object {
   z-index: 1;
   width: min(35%, 8.75rem);
   height: auto;
   border-radius: 22%;
   filter: drop-shadow(0 14px 22px #05060ab8);
 }
-.subtrack-pill {
+.payque-pill {
   position: absolute;
   z-index: 2;
   right: 8%;
@@ -354,7 +354,7 @@
   font-weight: 800;
   font-size: clamp(.68rem, 1.15vw, .9rem);
 }
-.subtrack-pill span { color: #9c7438; }
+.payque-pill span { color: #9c7438; }
 
 .project-screenshots {
   display: flex;

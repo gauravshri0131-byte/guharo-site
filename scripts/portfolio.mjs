@@ -17,9 +17,9 @@ function renderArtwork(project, { featured = false, describeScreenshots = false 
       <div class="forge-timeline"><span></span><span></span><span></span><span></span><span></span></div>`,
     weather3d: `<div class="weather-halo"></div><div class="weather-sun"></div><div class="weather-cloud"><i></i><i></i><i></i><i></i></div>
       <div class="weather-reading"><strong>18°</strong><span>Partly cloudy</span></div>`,
-    subtrack: `<div class="subtrack-glow"></div><div class="subtrack-orbit"></div>
-      <img class="subtrack-object" src="/assets/subtrack-icon.png" alt="" width="128" height="128" loading="lazy">
-      <div class="subtrack-pill"><span>48h</span> Renewal Guard</div>`,
+    payque: `<div class="payque-glow"></div><div class="payque-orbit"></div>
+      <img class="payque-object" src="/assets/payque-icon.png" alt="" width="128" height="128" loading="lazy">
+      <div class="payque-pill"><span>48h</span> Renewal Guard</div>`,
   };
 
   const screenshots = project.screenshots || [];

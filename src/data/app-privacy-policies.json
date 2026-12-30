@@ -308,27 +308,27 @@
       }
     ]
   },
-  "subtrack": {
-    "appName": "SubTrack",
-    "packageId": "com.subtrack.app.subtrack",
+  "payque": {
+    "appName": "PayQue",
+    "packageId": "com.guharo.payque",
     "developer": "Guharo (Harsh Khatri & Gaurav Shrivastava)",
     "version": "1.1.0+2",
     "effectiveDate": "December 30, 2026",
     "supportEmail": "guharo.us@gmail.com",
-    "intro": "SubTrack is a privacy-first, offline subscription and recurring-bill tracker developed by Guharo (Harsh Khatri and Gaurav Shrivastava). Your financial notes, subscriptions, and preferences remain strictly on your device — we operate zero accounts, zero analytics SDKs, zero ad networks, and zero cloud sync servers.",
+    "intro": "PayQue is a privacy-first, offline subscription and recurring-bill tracker developed by Guharo (Harsh Khatri and Gaurav Shrivastava). Your financial notes, subscriptions, and preferences remain strictly on your device — we operate zero accounts, zero analytics SDKs, zero ad networks, and zero cloud sync servers.",
     "sections": [
       {
         "heading": "1. Zero Data Collection, Accounts, or Cloud Sync",
         "bullets": [
-          { "label": "Local-Only Persistence", "text": "All subscription names, amounts, billing cycles, renewal dates, trial flags, category filters, monthly budgets, currency choices, offline FX reference overrides, theme settings, autopay tags, and optional manage/cancel URLs are stored solely on your device in private app storage (SharedPreferences keys subtrack_subscriptions_v1 and subtrack_preferences_v1)." },
-          { "label": "No Analytics or Advertising SDKs", "text": "SubTrack contains zero behavioral telemetry, zero crash-tracking trackers, and zero advertising SDKs." },
+          { "label": "Local-Only Persistence", "text": "All subscription names, amounts, billing cycles, renewal dates, trial flags, category filters, monthly budgets, currency choices, offline FX reference overrides, theme settings, autopay tags, and optional manage/cancel URLs are stored solely on your device in private app storage (SharedPreferences keys payque_subscriptions_v1 and payque_preferences_v1)." },
+          { "label": "No Analytics or Advertising SDKs", "text": "PayQue contains zero behavioral telemetry, zero crash-tracking trackers, and zero advertising SDKs." },
           { "label": "Volatile Sandbox Preview", "text": "The interactive Sample Sandbox mode runs strictly in memory without writing demo bills to local storage or scheduling system alarms." }
         ]
       },
       {
         "heading": "2. No Bank, SMS, Email, or Payment Scraping",
         "paragraphs": [
-          "SubTrack never connects to your bank accounts, payment processors, SMS inbox, or email accounts. Autopay source labels (such as UPI Autopay, Card, App Store, Google Play, or Bank Mandate), Quick Bundles, Smart Paste/CSV draft entries, and optional manage links are 100% user-entered or user-assisted offline."
+          "PayQue never connects to your bank accounts, payment processors, SMS inbox, or email accounts. Autopay source labels (such as UPI Autopay, Card, App Store, Google Play, or Bank Mandate), Quick Bundles, Smart Paste/CSV draft entries, and optional manage links are 100% user-entered or user-assisted offline."
         ],
         "afterParagraphs": [
           "Multi-currency conversions use bundled offline reference rates and any manual overrides you configure locally — no external foreign-exchange network requests are performed."
@@ -337,24 +337,24 @@
       {
         "heading": "3. Android Permissions Declared",
         "paragraphs": [
-          "SubTrack declares only the minimum Android permissions needed for optional local renewal reminders:"
+          "PayQue declares only the minimum Android permissions needed for optional local renewal reminders:"
         ],
         "bullets": [
           { "label": "Notifications (android.permission.POST_NOTIFICATIONS)", "text": "Optional permission requested only when you enable renewal and trial alerts to deliver on-device reminders at your chosen 24h, 48h, or 72h lead time." },
           { "label": "Boot Receiver (android.permission.RECEIVE_BOOT_COMPLETED)", "text": "Used solely to reschedule your enabled local renewal reminders automatically after a device reboot or app update." },
-          { "label": "Permissions Not Requested", "text": "SubTrack declares no INTERNET, camera, microphone, contacts, SMS, call-log, or location permissions." }
+          { "label": "Permissions Not Requested", "text": "PayQue declares no INTERNET, camera, microphone, contacts, SMS, call-log, or location permissions." }
         ]
       },
       {
         "heading": "4. Clipboard & Optional Manage Links",
         "paragraphs": [
-          "SubTrack accesses the system clipboard only when you explicitly tap Paste Clipboard (during Smart Paste CSV import), Copy Link (on a manage URL), or Copy URL (for this policy). Optional manage/cancel URLs are validated locally and stored offline for your reference without background network fetches."
+          "PayQue accesses the system clipboard only when you explicitly tap Paste Clipboard (during Smart Paste CSV import), Copy Link (on a manage URL), or Copy URL (for this policy). Optional manage/cancel URLs are validated locally and stored offline for your reference without background network fetches."
         ]
       },
       {
         "heading": "5. Data Retention & Permanent Deletion",
         "paragraphs": [
-          "Your records remain under your control on your device until you choose to remove them. You can pause or delete individual subscriptions anytime, use Settings -> Clear All Bills to wipe tracked plans, or clear app storage / uninstall SubTrack to remove all local app data permanently."
+          "Your records remain under your control on your device until you choose to remove them. You can pause or delete individual subscriptions anytime, use Settings -> Clear All Bills to wipe tracked plans, or clear app storage / uninstall PayQue to remove all local app data permanently."
         ],
         "afterParagraphs": [
           "If you email support at guharo.us@gmail.com, your correspondence is retained only as needed to resolve your inquiry. You may request deletion of support correspondence at any time."
@@ -363,14 +363,14 @@
       {
         "heading": "6. Children's Privacy & Policy Updates",
         "paragraphs": [
-          "Because SubTrack operates locally on-device and collects zero personal data, it does not knowingly collect personal information from children under 13 or the applicable age of consent in your jurisdiction.",
-          "If future versions introduce new capabilities or permissions, this Privacy Policy will be updated both inside SubTrack (Settings -> Privacy Policy) and at https://guharo.us/apps/subtrack/privacy-policy/ with a revised effective date."
+          "Because PayQue operates locally on-device and collects zero personal data, it does not knowingly collect personal information from children under 13 or the applicable age of consent in your jurisdiction.",
+          "If future versions introduce new capabilities or permissions, this Privacy Policy will be updated both inside PayQue (Settings -> Privacy Policy) and at https://guharo.us/apps/payque/privacy-policy/ with a revised effective date."
         ]
       },
       {
         "heading": "7. Contact Us",
         "paragraphs": [
-          "For privacy questions, support, or data deletion requests regarding SubTrack, contact Guharo (Harsh Khatri & Gaurav Shrivastava):"
+          "For privacy questions, support, or data deletion requests regarding PayQue, contact Guharo (Harsh Khatri & Gaurav Shrivastava):"
         ],
         "contactEmail": "guharo.us@gmail.com"
       }

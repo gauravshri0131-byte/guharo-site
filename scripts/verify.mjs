@@ -29,9 +29,9 @@ const requiredFiles = [
   "apps/numera-3d/privacy-policy/index.html",
   "apps/3d-forge/privacy-policy/index.html",
   "apps/weather3d/privacy-policy/index.html",
-  "apps/subtrack/index.html",
-  "apps/subtrack/privacy-policy/index.html",
-  "assets/subtrack-icon.png",
+  "apps/payque/index.html",
+  "apps/payque/privacy-policy/index.html",
+  "assets/payque-icon.png",
   "apps/kalkulator/privacy-policy/index.html",
   "data-deletion/index.html",
   "terms/index.html",
@@ -110,6 +110,7 @@ for (const file of htmlFiles) {
     const target = path.endsWith("/") ? join(distDir, path, "index.html") : join(distDir, path);
     assert.ok(existsSync(target), `${rel}: broken local URL ${path}`);
   }
+  assert.doesNotMatch(html, /\bsubtrack\b/i, `${rel}: stale SubTrack reference`);
 }
 
 const css = readFileSync(join(distDir, "styles.css"), "utf8");
